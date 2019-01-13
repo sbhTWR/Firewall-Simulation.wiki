@@ -1,1 +1,1 @@
-Welcome to the Firewall-Simulation wiki!
+Click on one of the links on right for details.
